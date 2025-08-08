@@ -11,3 +11,34 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* Center the content */
+.container {
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* Input field styling */
+.input-field {
+  padding: 10px;
+  border-radius: 5px;
+  width: 250px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+}
+
+/* Button styling */
+.focus-button {
+  margin-top: 20px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.focus-button:hover {
+  background-color: #0056b3;
+}
+
